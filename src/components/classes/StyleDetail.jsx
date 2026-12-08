@@ -17,11 +17,12 @@ export default function StyleDetail({ style, index }) {
   const numX = useTransform(scrollYProgress, [0, 1], index % 2 ? [-80, 80] : [80, -80]);
   const flip = index % 2 === 1;
   const colors = pickColors(style, useTheme());
+  const num = String(index + 1).padStart(2, '0');
 
   return (
     <section id={style.id} className={`style-detail ${flip ? 'style-detail--flip' : ''}`} ref={ref} style={{ '--a': colors[0], '--b': colors[1] }}>
       <motion.span className="style-detail__bignum" style={{ x: numX }} aria-hidden="true">
-        0{index + 1}
+        {num}
       </motion.span>
       <div className="container style-detail__grid">
         <motion.div className="style-detail__art" style={{ y: artY }}>
@@ -35,7 +36,7 @@ export default function StyleDetail({ style, index }) {
         </motion.div>
 
         <div className="style-detail__copy">
-          <Reveal as="span" className="eyebrow">Style 0{index + 1}</Reveal>
+          <Reveal as="span" className="eyebrow">Style {num}</Reveal>
           <Reveal as="h2" className="h2 style-detail__title">{style.name}</Reveal>
           <Reveal as="p" className="style-detail__short" delay={0.05}>{style.short}</Reveal>
           <Reveal as="p" delay={0.1}>{style.description}</Reveal>

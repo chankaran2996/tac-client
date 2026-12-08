@@ -17,12 +17,12 @@ export default function Story() {
         <Reveal as="h2" className="h2">Built by dancers, for anyone who wants to move.</Reveal>
         <Reveal as="p" delay={0.1}>
           TAC Studios started with one simple idea: dance should not feel intimidating. It should feel like the best hour of
-          your day. What began as a small batch of friends in a single room grew into a full studio teaching six styles to
+          your day. What began as a small batch of friends in a single room grew into a full studio teaching eleven styles to
           kids, teens and adults.
         </Reveal>
         <Reveal as="p" delay={0.2}>
-          We mix the drama of Bollywood, the discipline of Western, the swagger of Hip Hop, the roots of Folk and the
-          raw energy of Tamil Rap — and we choreograph for weddings, schools, companies and creators across the city.
+          From the foundations of Hip-Hop and Breaking to the hits of Popping, the funk of Locking, the flow of House, the
+          fire of Krump and the glamour of Waacking — and we choreograph for weddings, schools, companies and creators across the city.
         </Reveal>
         <Reveal as="p" delay={0.3} className="story__sign">
           TAC Studios — <strong>where every beat counts.</strong>

@@ -37,82 +37,142 @@ export const navLinks = [
 
 export const danceStyles = [
   {
-    id: 'bollywood',
-    name: 'Bollywood',
-    short: 'Drama, expression and big-screen energy.',
-    description:
-      'Bollywood blends classical grace, folk rhythm and modern moves into one high-energy, story-driven style. Learn the hooksteps from chart-topping songs, the facial expressions (abhinaya) that sell a performance, and the stamina to carry a full routine.',
-    learn: ['Hookstep routines from trending songs', 'Expressions & storytelling', 'Hand gestures (mudras) with a modern twist', 'Stage formations for groups'],
-    level: 'All levels',
-    duration: '60 min',
-    colors: ['#9a7bec', '#b9a2f6'], colorsDark: ['#ff4d2e', '#ffb800'],
-    glyph: '✦',
-  },
-  {
-    id: 'western',
-    name: 'Western',
-    short: 'Contemporary, jazz and freestyle fusion.',
-    description:
-      'Our Western programme covers contemporary, jazz-funk and lyrical styles. Build body control, flexibility and musicality while learning to move with clean lines, fluid transitions and real emotion.',
-    learn: ['Contemporary floor work', 'Jazz-funk grooves', 'Turns, leaps & balance', 'Musicality and counts'],
-    level: 'Beginner – Advanced',
-    duration: '75 min',
-    colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#7b61ff', '#00c2ff'],
-    glyph: '◆',
-  },
-  {
     id: 'hiphop',
-    name: 'Hip Hop',
+    name: 'Hip-Hop',
     short: 'Grooves, attitude and street culture.',
     description:
-      'From old-school grooves to new-school choreography, our Hip Hop classes teach the foundations — bounce, rock, footwork — and the confidence to freestyle in a cypher. Popping, locking and krump workshops run every month.',
-    learn: ['Bounce, rock & groove foundations', 'Popping & locking basics', 'Freestyle and cypher etiquette', 'Battle-ready choreography'],
+      'The foundation of everything we teach. Learn the bounce, rock and footwork of old-school and new-school hip-hop, train your musicality on real records and build the confidence to step into a cypher.',
+    learn: ['Bounce, rock & groove foundations', 'Old-school party dances', 'Musicality on real hip-hop records', 'Battle-ready choreography'],
     level: 'All levels',
     duration: '75 min',
-    colors: ['#1a1a1f', '#6a4fd0'], colorsDark: ['#00e0a4', '#00a3ff'],
+    colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#00e0a4', '#00a3ff'],
     glyph: '▲',
   },
   {
-    id: 'folk',
-    name: 'Folk',
-    short: 'Roots, rhythm and celebration.',
+    id: 'freestyle',
+    name: 'Freestyle',
+    short: 'No choreography. Just you and the music.',
     description:
-      'Celebrate the traditions of India — Bhangra, Garba, Kuthu, Karagattam, Oyilattam and more. Folk classes are joyful, high-energy and perfect for festivals, school programmes and cultural events.',
-    learn: ['Bhangra & Garba basics', 'Tamil folk — Kuthu, Oyilattam, Karagattam', 'Traditional props & formations', 'Festival performance pieces'],
-    level: 'All ages',
+      'Freestyle is where every style comes together. We train you to listen, react and create on the spot — building your own vocabulary, mixing techniques and finding a style that is unmistakably yours.',
+    learn: ['Improvisation drills & concepts', 'Mixing styles on the fly', 'Building your own vocabulary', 'Cypher and battle practice'],
+    level: 'Intermediate & up',
     duration: '60 min',
-    colors: ['#8b6cf0', '#d6c8fb'], colorsDark: ['#ffb800', '#ff5f8f'],
-    glyph: '❖',
+    colors: ['#9a7bec', '#d6c8fb'], colorsDark: ['#f5f3ee', '#ff4d2e'],
+    glyph: '✷',
   },
   {
-    id: 'tamilrap',
-    name: 'Tamil Rap',
-    short: 'Local beats, heavy bass, pure swag.',
+    id: 'popping',
+    name: 'Popping',
+    short: 'Hits, waves and robotic illusions.',
     description:
-      'Our signature style. Tamil Rap choreography fuses hip hop technique with the punch of Tamil independent music and kuthu energy. Sharp, rhythmic and made for reels, stages and battles.',
-    learn: ['Kuthu-meets-hip-hop footwork', 'Sharp hits & accents on Tamil beats', 'Reel-ready short routines', 'Attitude, swag & stage presence'],
-    level: 'Beginner – Advanced',
+      'Popping is the art of contracting and releasing muscles to create a hit on the beat. From the fresno and dime stops to waving, tutting and animation, learn the control that makes the body look like a machine.',
+    learn: ['Hits & the fresno', 'Arm and body waves', 'Dime stops & robot', 'Tutting and animation basics'],
+    level: 'All levels',
     duration: '60 min',
-    colors: ['#1a1a1f', '#c084fc'], colorsDark: ['#ff2d55', '#7b61ff'],
+    colors: ['#1a1a1f', '#7b5ce0'], colorsDark: ['#00c2ff', '#7b61ff'],
+    glyph: '◆',
+  },
+  {
+    id: 'locking',
+    name: 'Locking',
+    short: 'Points, locks and pure funk energy.',
+    description:
+      'Born from funk music, Locking is all about fun and showmanship. Freeze in place with locks, hit points and wrist rolls, drop into knee drops and bring the crowd with you.',
+    learn: ['Locks, points & wrist rolls', 'Scoobot, stop-and-go, pacing', 'Knee drops & splits (scaled)', 'Funk musicality & character'],
+    level: 'All levels',
+    duration: '60 min',
+    colors: ['#6a4fd0', '#c084fc'], colorsDark: ['#ffb800', '#ff4d2e'],
+    glyph: '✦',
+  },
+  {
+    id: 'breaking',
+    name: 'Breaking',
+    short: 'Toprock, footwork, power and freezes.',
+    description:
+      'The original b-boy and b-girl dance. Build from toprock and go-downs to footwork, freezes and power moves, with strength and flexibility training built into every class.',
+    learn: ['Toprock & go-downs', 'Six-step and footwork patterns', 'Baby freeze, chair & other freezes', 'Conditioning for power moves'],
+    level: 'Beginner – Advanced',
+    duration: '90 min',
+    colors: ['#16151c', '#9a7bec'], colorsDark: ['#ff4d2e', '#ffb800'],
+    glyph: '■',
+  },
+  {
+    id: 'house',
+    name: 'House Dance',
+    short: 'Jacking, footwork and endless flow.',
+    description:
+      'Rooted in the clubs of Chicago and New York, House Dance is fast, light and soulful. Learn to jack to the groove, glide through shuffles and loafing, and stay smooth through long sets.',
+    learn: ['Jacking — the core groove', 'Shuffles, loafing & heel-toe', 'Lofting and floor transitions', 'Stamina for long sets'],
+    level: 'All levels',
+    duration: '60 min',
+    colors: ['#8b6cf0', '#c4b2f5'], colorsDark: ['#7b61ff', '#00e0a4'],
     glyph: '●',
   },
   {
-    id: 'custom',
-    name: 'Custom Choreography',
-    short: 'Your song. Your story. Our moves.',
+    id: 'krump',
+    name: 'Krump',
+    short: 'Raw power. Big emotion.',
     description:
-      'Wedding sangeet, first dance, corporate show, school annual day or music video — we design choreography around your song, your skill level and your timeline, then train you until you own it.',
-    learn: ['Song selection & mixing', 'Choreography built for your group', 'Rehearsal plan up to the big day', 'Formations, props & costume tips'],
-    level: 'Any group size',
-    duration: 'Flexible',
-    colors: ['#4b3a9e', '#c4b2f5'], colorsDark: ['#f5f3ee', '#ff4d2e'],
-    glyph: '✷',
+      'Krump is expressive, aggressive and deeply personal. Chest pops, stomps, arm swings and jabs become a language for telling your story with full intensity.',
+    learn: ['Chest pops, stomps & arm swings', 'Jabs and character building', 'Telling a story with intensity', 'Session & battle etiquette'],
+    level: 'Intermediate & up',
+    duration: '60 min',
+    colors: ['#4b3a9e', '#9a7bec'], colorsDark: ['#ff2d55', '#ff4d2e'],
+    glyph: '✚',
+  },
+  {
+    id: 'commercial',
+    name: 'Commercial Dance',
+    short: 'Music-video energy, stage-ready sharp.',
+    description:
+      'The style you see in music videos, concerts and reels. Commercial Dance blends hip-hop, jazz and pop choreography with performance, camera awareness and clean formations.',
+    learn: ['Pop & music-video choreography', 'Performance & facials', 'Dancing for camera and reels', 'Group formations & transitions'],
+    level: 'All levels',
+    duration: '75 min',
+    colors: ['#a78bfa', '#f0abfc'], colorsDark: ['#ff5f8f', '#ffb800'],
+    glyph: '★',
+  },
+  {
+    id: 'jazzfunk',
+    name: 'Jazz Funk',
+    short: 'Sharp lines with a sassy groove.',
+    description:
+      'Jazz Funk combines jazz technique — clean lines, turns and control — with the attitude and groove of hip-hop. Expect hip rolls, sharp arms and a lot of personality.',
+    learn: ['Jazz lines, turns & isolations', 'Hip rolls and body rolls', 'Attitude, facials & storytelling', 'Heels-friendly choreography'],
+    level: 'Beginner – Advanced',
+    duration: '75 min',
+    colors: ['#7c3aed', '#d8b4fe'], colorsDark: ['#7b61ff', '#ff5f8f'],
+    glyph: '◈',
+  },
+  {
+    id: 'waacking',
+    name: 'Waacking',
+    short: 'Arm whips, poses and disco glamour.',
+    description:
+      'Waacking was born in the disco clubs of 1970s LA. Fast arm whips over the head, dramatic poses and big character turn every song into a show.',
+    learn: ['Arm whips, rolls & spins', 'Posing and the hand line', 'Walks, struts & character', 'Disco & funk musicality'],
+    level: 'All levels',
+    duration: '60 min',
+    colors: ['#c084fc', '#ede9fe'], colorsDark: ['#ff5f8f', '#7b61ff'],
+    glyph: '✺',
+  },
+  {
+    id: 'dancehall',
+    name: 'Dancehall',
+    short: 'Jamaican vibes, bounce and whine.',
+    description:
+      'Straight from the streets of Jamaica, Dancehall is all bounce, rhythm and joy. Learn the classic steps — from the Gully Creepa to the Willie Bounce — and the hip whine that ties it all together.',
+    learn: ['Classic dancehall steps', 'Whine and body control', 'Bounce, footwork & grooves', 'Party-ready routines'],
+    level: 'All levels',
+    duration: '60 min',
+    colors: ['#5b3fc4', '#b9a2f6'], colorsDark: ['#00e0a4', '#ffb800'],
+    glyph: '⬢',
   },
 ];
 
 export const stats = [
   { value: 1200, suffix: '+', label: 'Students trained' },
-  { value: 6, suffix: '', label: 'Dance styles' },
+  { value: 11, suffix: '', label: 'Dance styles' },
   { value: 250, suffix: '+', label: 'Events choreographed' },
   { value: 40, suffix: '+', label: 'Weekly classes' },
 ];
@@ -127,17 +187,17 @@ export const whyUs = [
 ];
 
 export const testimonials = [
-  { name: 'Priya R.', role: 'Bollywood student', quote: 'I joined with zero dance experience. Six months later I performed at my cousin’s sangeet and everyone asked where I learned. TAC changed my confidence completely.' },
-  { name: 'Arjun K.', role: 'Hip Hop & Tamil Rap', quote: 'The Tamil Rap batch is unreal. The energy, the choreography, the reels we shoot — this is the best part of my week.' },
+  { name: 'Priya R.', role: 'Commercial Dance student', quote: 'I joined with zero dance experience. Six months later I was in our showcase’s opening number and everyone asked where I learned. TAC changed my confidence completely.' },
+  { name: 'Arjun K.', role: 'Popping & Krump', quote: 'The popping batch is unreal. The hits, the waves, the sessions after class — this is the best part of my week.' },
   { name: 'Meena & Karthik', role: 'Wedding choreography', quote: 'They choreographed our entire sangeet for 22 family members — kids to grandparents. Patient, creative and so organised. Our guests still talk about it.' },
-  { name: 'Lakshmi S.', role: 'Parent', quote: 'My daughter looks forward to her Folk and Western classes every weekend. The teachers are caring and she has grown so much on stage.' },
+  { name: 'Lakshmi S.', role: 'Parent', quote: 'My daughter looks forward to her Hip-Hop and Breaking classes every weekend. The teachers are caring and she has grown so much on stage.' },
 ];
 
 export const team = [
-  { name: 'Instructor Name', role: 'Founder & Lead Choreographer', styles: 'Bollywood · Custom', colors: ['#9a7bec', '#b9a2f6'], colorsDark: ['#ff4d2e', '#ffb800'] },
-  { name: 'Instructor Name', role: 'Hip Hop Head Coach', styles: 'Hip Hop · Tamil Rap', colors: ['#1a1a1f', '#6a4fd0'], colorsDark: ['#00e0a4', '#00a3ff'] },
-  { name: 'Instructor Name', role: 'Western Faculty', styles: 'Contemporary · Jazz', colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#7b61ff', '#00c2ff'] },
-  { name: 'Instructor Name', role: 'Folk Specialist', styles: 'Folk · Kids batches', colors: ['#8b6cf0', '#d6c8fb'], colorsDark: ['#ffb800', '#ff5f8f'] },
+  { name: 'Instructor Name', role: 'Founder & Lead Choreographer', styles: 'Hip-Hop · Commercial', colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#00e0a4', '#00a3ff'] },
+  { name: 'Instructor Name', role: 'Popping & Locking Coach', styles: 'Popping · Locking · Krump', colors: ['#1a1a1f', '#7b5ce0'], colorsDark: ['#00c2ff', '#7b61ff'] },
+  { name: 'Instructor Name', role: 'Jazz Funk Faculty', styles: 'Jazz Funk · Waacking', colors: ['#7c3aed', '#d8b4fe'], colorsDark: ['#7b61ff', '#ff5f8f'] },
+  { name: 'Instructor Name', role: 'Breaking Coach', styles: 'Breaking · Kids batches', colors: ['#16151c', '#9a7bec'], colorsDark: ['#ff4d2e', '#ffb800'] },
 ];
 
 export const values = [
@@ -148,10 +208,10 @@ export const values = [
 ];
 
 export const timeline = [
-  { year: 'Year 1', title: 'The first batch', text: 'TAC Studios started with a single room, a speaker and a handful of students who loved to dance.' },
-  { year: 'Year 2', title: 'Styles expand', text: 'Hip Hop and Western joined Bollywood and Folk. Kids batches launched on weekends.' },
-  { year: 'Year 3', title: 'Tamil Rap is born', text: 'Our signature Tamil Rap style took off on reels and became our most requested class.' },
-  { year: 'Today', title: 'Stages & screens', text: 'Hundreds of events, weddings and shows choreographed — and the community keeps growing.' },
+  { year: 'Year 1', title: 'The first batch', text: 'TAC Studios started with a single room, a speaker and a handful of students who loved hip-hop.' },
+  { year: 'Year 2', title: 'Styles expand', text: 'Popping, Locking and Breaking joined the timetable. Kids batches launched on weekends.' },
+  { year: 'Year 3', title: 'Studio styles grow', text: 'House, Krump, Waacking, Jazz Funk, Commercial and Dancehall classes filled out the week.' },
+  { year: 'Today', title: 'Stages & screens', text: 'Hundreds of events, battles and shows — and the community keeps growing.' },
 ];
 
 export const choreoServices = [
@@ -173,26 +233,29 @@ export const choreoProcess = [
 export const days = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
 
 export const schedule = [
-  { day: 'Mon', time: '7:00 AM', style: 'bollywood', level: 'Beginner', batch: 'Adults' },
-  { day: 'Mon', time: '5:00 PM', style: 'folk', level: 'All', batch: 'Kids 6–12' },
-  { day: 'Mon', time: '7:30 PM', style: 'hiphop', level: 'Intermediate', batch: 'Teens & Adults' },
-  { day: 'Tue', time: '6:30 AM', style: 'western', level: 'Beginner', batch: 'Adults' },
-  { day: 'Tue', time: '6:00 PM', style: 'tamilrap', level: 'All', batch: 'Teens & Adults' },
-  { day: 'Tue', time: '8:00 PM', style: 'bollywood', level: 'Intermediate', batch: 'Adults' },
-  { day: 'Wed', time: '7:00 AM', style: 'bollywood', level: 'Beginner', batch: 'Adults' },
-  { day: 'Wed', time: '5:00 PM', style: 'hiphop', level: 'Beginner', batch: 'Kids 8–14' },
-  { day: 'Wed', time: '7:30 PM', style: 'western', level: 'Advanced', batch: 'Adults' },
-  { day: 'Thu', time: '6:30 AM', style: 'western', level: 'Beginner', batch: 'Adults' },
-  { day: 'Thu', time: '6:00 PM', style: 'tamilrap', level: 'Intermediate', batch: 'Teens & Adults' },
-  { day: 'Thu', time: '8:00 PM', style: 'folk', level: 'All', batch: 'Adults' },
-  { day: 'Fri', time: '5:00 PM', style: 'bollywood', level: 'All', batch: 'Kids 6–12' },
-  { day: 'Fri', time: '7:30 PM', style: 'hiphop', level: 'Advanced', batch: 'Crew' },
-  { day: 'Sat', time: '8:00 AM', style: 'folk', level: 'All', batch: 'Kids 5–10' },
-  { day: 'Sat', time: '10:00 AM', style: 'western', level: 'All', batch: 'Kids 8–14' },
-  { day: 'Sat', time: '4:00 PM', style: 'tamilrap', level: 'All', batch: 'Open class' },
-  { day: 'Sat', time: '6:00 PM', style: 'custom', level: 'By booking', batch: 'Wedding / events' },
-  { day: 'Sun', time: '9:00 AM', style: 'bollywood', level: 'All', batch: 'Family batch' },
-  { day: 'Sun', time: '11:00 AM', style: 'custom', level: 'By booking', batch: 'Wedding / events' },
+  { day: 'Mon', time: '7:00 AM', style: 'hiphop', level: 'Beginner', batch: 'Adults' },
+  { day: 'Mon', time: '5:00 PM', style: 'breaking', level: 'All', batch: 'Kids 8–14' },
+  { day: 'Mon', time: '6:30 PM', style: 'popping', level: 'Beginner', batch: 'Teens & Adults' },
+  { day: 'Mon', time: '8:00 PM', style: 'jazzfunk', level: 'Intermediate', batch: 'Adults' },
+  { day: 'Tue', time: '6:30 AM', style: 'commercial', level: 'Beginner', batch: 'Adults' },
+  { day: 'Tue', time: '6:00 PM', style: 'locking', level: 'All', batch: 'Teens & Adults' },
+  { day: 'Tue', time: '8:00 PM', style: 'house', level: 'All', batch: 'Adults' },
+  { day: 'Wed', time: '7:00 AM', style: 'hiphop', level: 'Beginner', batch: 'Adults' },
+  { day: 'Wed', time: '5:00 PM', style: 'hiphop', level: 'Beginner', batch: 'Kids 6–12' },
+  { day: 'Wed', time: '6:30 PM', style: 'krump', level: 'Intermediate', batch: 'Teens & Adults' },
+  { day: 'Wed', time: '8:00 PM', style: 'waacking', level: 'All', batch: 'Adults' },
+  { day: 'Thu', time: '6:30 AM', style: 'commercial', level: 'Beginner', batch: 'Adults' },
+  { day: 'Thu', time: '6:00 PM', style: 'popping', level: 'Intermediate', batch: 'Teens & Adults' },
+  { day: 'Thu', time: '8:00 PM', style: 'dancehall', level: 'All', batch: 'Adults' },
+  { day: 'Fri', time: '5:00 PM', style: 'breaking', level: 'Intermediate', batch: 'Teens' },
+  { day: 'Fri', time: '6:30 PM', style: 'jazzfunk', level: 'All', batch: 'Teens & Adults' },
+  { day: 'Fri', time: '8:00 PM', style: 'freestyle', level: 'Advanced', batch: 'Crew' },
+  { day: 'Sat', time: '8:00 AM', style: 'hiphop', level: 'All', batch: 'Kids 5–10' },
+  { day: 'Sat', time: '10:00 AM', style: 'commercial', level: 'All', batch: 'Kids 8–14' },
+  { day: 'Sat', time: '4:00 PM', style: 'house', level: 'All', batch: 'Open class' },
+  { day: 'Sat', time: '6:00 PM', style: 'freestyle', level: 'All', batch: 'Open cypher' },
+  { day: 'Sun', time: '9:00 AM', style: 'dancehall', level: 'All', batch: 'Open class' },
+  { day: 'Sun', time: '11:00 AM', style: 'locking', level: 'Beginner', batch: 'Adults' },
 ];
 
 export const plans = [
@@ -217,7 +280,7 @@ export const plans = [
     price: { monthly: 3999, quarterly: 10999 },
     unit: '/ month',
     blurb: 'Unlimited classes across every style.',
-    features: ['Unlimited classes', 'All 6 styles', 'Monthly workshops included', 'Priority for events & reels'],
+    features: ['Unlimited classes', 'All 11 styles', 'Monthly workshops included', 'Priority for events & reels'],
     highlight: false,
   },
 ];
@@ -225,25 +288,28 @@ export const plans = [
 export const faqs = [
   { q: 'I have never danced before. Can I join?', a: 'Absolutely. Most of our students started as complete beginners. Beginner batches start from the very basics and your first trial class is free.' },
   { q: 'What age groups do you teach?', a: 'Kids from 5 years, teens, adults and seniors. Kids and adult batches run separately so everyone learns comfortably.' },
-  { q: 'What should I wear to class?', a: 'Comfortable clothes you can move in and clean indoor sneakers (for Hip Hop, Western and Tamil Rap). Folk and Bollywood can be done barefoot.' },
+  { q: 'What should I wear to class?', a: 'Comfortable clothes you can move in and clean indoor sneakers. For Breaking, wear long sleeves and avoid zips or buttons; for Jazz Funk, heels are optional once you are comfortable.' },
   { q: 'How far in advance should we book wedding choreography?', a: 'Ideally 4–8 weeks before the event, depending on the number of songs and dancers. Short on time? Call us — we have done crash courses in a week.' },
-  { q: 'Can I switch styles or batches?', a: 'Yes. Groove members can switch style each month, and All Access members can attend any batch at any time.' },
+  { q: 'Can I switch styles or batches?', a: 'Yes. Groove members can switch to any of our 11 styles each month, and All Access members can attend any batch at any time.' },
   { q: 'Do you offer private or online classes?', a: 'Yes — one-on-one private sessions are available at the studio, at your home, or online over video call.' },
 ];
 
 export const galleryItems = [
-  { id: 1, title: 'Annual Showcase', category: 'Shows', style: 'bollywood', size: 'tall' },
-  { id: 2, title: 'Hip Hop Cypher Night', category: 'Classes', style: 'hiphop', size: 'wide' },
-  { id: 3, title: 'Sangeet — Family Medley', category: 'Weddings', style: 'custom', size: 'normal' },
-  { id: 4, title: 'Kuthu Workshop', category: 'Workshops', style: 'folk', size: 'normal' },
-  { id: 5, title: 'Tamil Rap Reel Shoot', category: 'Reels', style: 'tamilrap', size: 'tall' },
-  { id: 6, title: 'Contemporary Duet', category: 'Shows', style: 'western', size: 'normal' },
-  { id: 7, title: 'Kids Folk Batch', category: 'Classes', style: 'folk', size: 'wide' },
-  { id: 8, title: 'Corporate Annual Day', category: 'Events', style: 'custom', size: 'normal' },
-  { id: 9, title: 'Bollywood Flash Mob', category: 'Events', style: 'bollywood', size: 'normal' },
-  { id: 10, title: 'Popping Masterclass', category: 'Workshops', style: 'hiphop', size: 'tall' },
-  { id: 11, title: 'Couple First Dance', category: 'Weddings', style: 'western', size: 'normal' },
-  { id: 12, title: 'Crew Battle Finals', category: 'Shows', style: 'tamilrap', size: 'wide' },
+  { id: 1, title: 'Annual Showcase', category: 'Shows', style: 'commercial', size: 'tall' },
+  { id: 2, title: 'Hip-Hop Cypher Night', category: 'Classes', style: 'hiphop', size: 'wide' },
+  { id: 3, title: 'Sangeet — Family Medley', category: 'Weddings', style: 'commercial', size: 'normal' },
+  { id: 4, title: 'Breaking Workshop', category: 'Workshops', style: 'breaking', size: 'normal' },
+  { id: 5, title: 'Krump Session Reel', category: 'Reels', style: 'krump', size: 'tall' },
+  { id: 6, title: 'Jazz Funk Duet', category: 'Shows', style: 'jazzfunk', size: 'normal' },
+  { id: 7, title: 'Kids Hip-Hop Batch', category: 'Classes', style: 'hiphop', size: 'wide' },
+  { id: 8, title: 'Corporate Annual Day', category: 'Events', style: 'commercial', size: 'normal' },
+  { id: 9, title: 'House Dance Jam', category: 'Events', style: 'house', size: 'normal' },
+  { id: 10, title: 'Popping Masterclass', category: 'Workshops', style: 'popping', size: 'tall' },
+  { id: 11, title: 'Waacking Showcase', category: 'Shows', style: 'waacking', size: 'normal' },
+  { id: 12, title: 'Crew Battle Finals', category: 'Shows', style: 'breaking', size: 'wide' },
+  { id: 13, title: 'Locking Workshop', category: 'Workshops', style: 'locking', size: 'normal' },
+  { id: 14, title: 'Dancehall Night', category: 'Events', style: 'dancehall', size: 'normal' },
+  { id: 15, title: 'Freestyle Cypher', category: 'Classes', style: 'freestyle', size: 'wide' },
 ];
 // To use real photos: add `image: '/gallery/your-photo.jpg'` to any item
 // above and put the file in client/public/gallery/.

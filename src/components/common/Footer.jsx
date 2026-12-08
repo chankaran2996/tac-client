@@ -22,7 +22,7 @@ export default function Footer() {
         <div className="footer__brand">
           <img src={logoFor(theme)} alt="TAC Studios" className="footer__logo" />
           <p>{studio.tagline}</p>
-          <p className="muted">Bollywood · Western · Hip Hop · Folk · Tamil Rap · Custom Choreography</p>
+          <p className="muted">{danceStyles.map((s) => s.name).join(' · ')}</p>
         </div>
 
         <div>

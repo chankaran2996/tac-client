@@ -24,7 +24,7 @@ export default function Classes() {
       <PageHeader
         eyebrow="Classes"
         title="All styles. Endless ways to move."
-        text="From expressive Bollywood to hard-hitting Tamil Rap — choose one style or try them all."
+        text="From Hip-Hop foundations to Krump, Waacking and Dancehall — choose one style or try them all."
         bgWord="CLASSES"
       />
       <StyleNav />

@@ -51,7 +51,7 @@ export default function StylesScroller() {
               <TiltCard className="style-card" max={8}>
                 <StyleArt style={s} label={false} className="style-card__art" />
                 <div className="style-card__body">
-                  <span className="style-card__num">0{i + 1}</span>
+                  <span className="style-card__num">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.name}</h3>
                   <p>{s.short}</p>
                   <div className="style-card__meta">

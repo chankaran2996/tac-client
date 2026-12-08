@@ -55,7 +55,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 1.15, duration: 0.8 }}
         >
-          Bollywood, Western, Hip Hop, Folk, Tamil Rap and custom choreography — for kids, teens and adults.
+          Hip-Hop, Popping, Locking, Breaking, House, Krump, Waacking, Dancehall and more — for kids, teens and adults.
           Learn from performers, train like a pro and own every stage you step on.
         </motion.p>
 

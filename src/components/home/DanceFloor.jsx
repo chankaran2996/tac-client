@@ -8,12 +8,17 @@ import { pickColors, scenePalettes, useTheme } from '../../hooks/useTheme.js';
 const CrewScene = lazy(() => import('../three/dancer/CrewScene.jsx'));
 
 const options = [
-  { id: 'hiphop', label: 'Hip Hop', caption: 'Groove, bounce & chest pops' },
-  { id: 'bollywood', label: 'Bollywood', caption: 'Hands up, hips sway, full filmy' },
-  { id: 'folk', label: 'Folk', caption: 'Bhangra knee lifts & shoulder bounce' },
-  { id: 'tamilrap', label: 'Tamil Rap', caption: 'Sharp kuthu hits on every beat' },
-  { id: 'western', label: 'Western', caption: 'Flowing contemporary lines' },
-  { id: 'custom', label: 'Freestyle', caption: 'A mash-up of every style' },
+  { id: 'hiphop', label: 'Hip-Hop', caption: 'Groove, bounce & chest pops' },
+  { id: 'popping', label: 'Popping', caption: 'Robot angles and a hit on every beat' },
+  { id: 'locking', label: 'Locking', caption: 'Point, lock, knee drop — freeze!' },
+  { id: 'breaking', label: 'Breaking', caption: 'Toprock, then a get-down every 8 counts' },
+  { id: 'house', label: 'House', caption: 'Jacking torso & shuffling footwork' },
+  { id: 'krump', label: 'Krump', caption: 'Chest pops, stomps and arm swings' },
+  { id: 'commercial', label: 'Commercial', caption: 'Music-video hits and hair flips' },
+  { id: 'jazzfunk', label: 'Jazz Funk', caption: 'Sharp arm lines over rolling hips' },
+  { id: 'waacking', label: 'Waacking', caption: 'Arm whips overhead, then strike a pose' },
+  { id: 'dancehall', label: 'Dancehall', caption: 'Whining hips and a deep bounce' },
+  { id: 'freestyle', label: 'Freestyle', caption: 'Flows through every style' },
 ];
 
 // Interactive 3D crew: choose a style and the dancers switch their moves.

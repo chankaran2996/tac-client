@@ -41,7 +41,7 @@ function Hand({ mat, trail, trailColor }) {
 
 /**
  * Stylised mannequin dancer built from primitives.
- * - `style`: key from moves.js (hiphop, bollywood, folk, western, tamilrap, custom)
+ * - `style`: a dance style id from data/content.js (see moves.js)
  * - Switching style blends smoothly: every joint is damped toward its target pose.
  */
 export default function Dancer({
