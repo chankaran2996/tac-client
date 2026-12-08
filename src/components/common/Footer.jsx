@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { danceStyles, navLinks, studio } from '../../data/content.js';
+import { logoFor, useTheme } from '../../hooks/useTheme.js';
 
 export default function Footer() {
+  const theme = useTheme();
   return (
     <footer className="footer">
       <div className="footer__big" aria-hidden="true">
@@ -18,7 +20,7 @@ export default function Footer() {
 
       <div className="container footer__grid">
         <div className="footer__brand">
-          <img src="/logo-white.png" alt="TAC Studios" className="footer__logo" />
+          <img src={logoFor(theme)} alt="TAC Studios" className="footer__logo" />
           <p>{studio.tagline}</p>
           <p className="muted">Bollywood · Western · Hip Hop · Folk · Tamil Rap · Custom Choreography</p>
         </div>

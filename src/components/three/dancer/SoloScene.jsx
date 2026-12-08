@@ -14,7 +14,7 @@ function Turntable({ pointer, children }) {
 }
 
 // One dancer performing a single style (used on the Classes page).
-export default function SoloScene({ style, accent = '#ff4d2e', active = true }) {
+export default function SoloScene({ style, accent = '#7b5ce0', active = true }) {
   const pointer = useWindowPointer();
   return (
     <Canvas

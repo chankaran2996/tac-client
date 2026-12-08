@@ -1,10 +1,12 @@
 import { useMemo, useState } from 'react';
 import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import { danceStyles, days, schedule, styleById } from '../../data/content.js';
+import { pickColors, useTheme } from '../../hooks/useTheme.js';
 
 const filters = [{ id: 'all', name: 'All styles' }, ...danceStyles];
 
 export default function Timetable() {
+  const theme = useTheme();
   const [active, setActive] = useState('all');
 
   const byDay = useMemo(() => {
@@ -55,7 +57,7 @@ export default function Timetable() {
                       key={`${c.day}-${c.time}`}
                       layout
                       className="timetable__class"
-                      style={{ '--a': s.colors[0], '--b': s.colors[1] }}
+                      style={{ '--a': pickColors(s, theme)[0], '--b': pickColors(s, theme)[1] }}
                       initial={{ opacity: 0, scale: 0.8 }}
                       animate={{ opacity: 1, scale: 1 }}
                       exit={{ opacity: 0, scale: 0.8 }}

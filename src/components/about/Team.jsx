@@ -1,9 +1,11 @@
 import { motion } from 'framer-motion';
 import { team } from '../../data/content.js';
+import { pickColors, useTheme } from '../../hooks/useTheme.js';
 import SectionTitle from '../common/SectionTitle.jsx';
 import TiltCard from '../common/TiltCard.jsx';
 
 export default function Team() {
+  const theme = useTheme();
   return (
     <section className="section container">
       <SectionTitle
@@ -21,7 +23,7 @@ export default function Team() {
             transition={{ delay: i * 0.1, duration: 0.8 }}
           >
             <TiltCard className="team__card" data-cursor="Hello">
-              <div className="team__photo" style={{ '--a': m.colors[0], '--b': m.colors[1] }}>
+              <div className="team__photo" style={{ '--a': pickColors(m, theme)[0], '--b': pickColors(m, theme)[1] }}>
                 <span>{m.styles.split(' · ')[0][0]}</span>
               </div>
               <h3>{m.name}</h3>

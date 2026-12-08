@@ -47,7 +47,7 @@ function Hand({ mat, trail, trailColor }) {
 export default function Dancer({
   style = 'hiphop',
   color = '#f5f3ee',
-  accent = '#ff4d2e',
+  accent = '#7b5ce0',
   offset = 0,
   speed = 1,
   trails = false,

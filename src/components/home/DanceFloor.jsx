@@ -3,6 +3,7 @@ import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
 import LazyScene from '../common/LazyScene.jsx';
 import SectionTitle from '../common/SectionTitle.jsx';
 import { styleById } from '../../data/content.js';
+import { pickColors, scenePalettes, useTheme } from '../../hooks/useTheme.js';
 
 const CrewScene = lazy(() => import('../three/dancer/CrewScene.jsx'));
 
@@ -19,7 +20,8 @@ const options = [
 export default function DanceFloor() {
   const [style, setStyle] = useState('hiphop');
   const current = options.find((o) => o.id === style);
-  const accent = styleById[style]?.colors[0] ?? '#ff4d2e';
+  const theme = useTheme();
+  const accent = styleById[style] ? pickColors(styleById[style], theme)[0] : scenePalettes[theme].accent;
 
   return (
     <section className="section dance-floor" style={{ '--a': accent }}>

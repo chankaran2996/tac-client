@@ -45,7 +45,7 @@ export const danceStyles = [
     learn: ['Hookstep routines from trending songs', 'Expressions & storytelling', 'Hand gestures (mudras) with a modern twist', 'Stage formations for groups'],
     level: 'All levels',
     duration: '60 min',
-    colors: ['#ff4d2e', '#ffb800'],
+    colors: ['#9a7bec', '#b9a2f6'], colorsDark: ['#ff4d2e', '#ffb800'],
     glyph: '✦',
   },
   {
@@ -57,7 +57,7 @@ export const danceStyles = [
     learn: ['Contemporary floor work', 'Jazz-funk grooves', 'Turns, leaps & balance', 'Musicality and counts'],
     level: 'Beginner – Advanced',
     duration: '75 min',
-    colors: ['#7b61ff', '#00c2ff'],
+    colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#7b61ff', '#00c2ff'],
     glyph: '◆',
   },
   {
@@ -69,7 +69,7 @@ export const danceStyles = [
     learn: ['Bounce, rock & groove foundations', 'Popping & locking basics', 'Freestyle and cypher etiquette', 'Battle-ready choreography'],
     level: 'All levels',
     duration: '75 min',
-    colors: ['#00e0a4', '#00a3ff'],
+    colors: ['#1a1a1f', '#6a4fd0'], colorsDark: ['#00e0a4', '#00a3ff'],
     glyph: '▲',
   },
   {
@@ -81,7 +81,7 @@ export const danceStyles = [
     learn: ['Bhangra & Garba basics', 'Tamil folk — Kuthu, Oyilattam, Karagattam', 'Traditional props & formations', 'Festival performance pieces'],
     level: 'All ages',
     duration: '60 min',
-    colors: ['#ffb800', '#ff5f8f'],
+    colors: ['#8b6cf0', '#d6c8fb'], colorsDark: ['#ffb800', '#ff5f8f'],
     glyph: '❖',
   },
   {
@@ -93,7 +93,7 @@ export const danceStyles = [
     learn: ['Kuthu-meets-hip-hop footwork', 'Sharp hits & accents on Tamil beats', 'Reel-ready short routines', 'Attitude, swag & stage presence'],
     level: 'Beginner – Advanced',
     duration: '60 min',
-    colors: ['#ff2d55', '#7b61ff'],
+    colors: ['#1a1a1f', '#c084fc'], colorsDark: ['#ff2d55', '#7b61ff'],
     glyph: '●',
   },
   {
@@ -105,7 +105,7 @@ export const danceStyles = [
     learn: ['Song selection & mixing', 'Choreography built for your group', 'Rehearsal plan up to the big day', 'Formations, props & costume tips'],
     level: 'Any group size',
     duration: 'Flexible',
-    colors: ['#f5f3ee', '#ff4d2e'],
+    colors: ['#4b3a9e', '#c4b2f5'], colorsDark: ['#f5f3ee', '#ff4d2e'],
     glyph: '✷',
   },
 ];
@@ -134,10 +134,10 @@ export const testimonials = [
 ];
 
 export const team = [
-  { name: 'Instructor Name', role: 'Founder & Lead Choreographer', styles: 'Bollywood · Custom', colors: ['#ff4d2e', '#ffb800'] },
-  { name: 'Instructor Name', role: 'Hip Hop Head Coach', styles: 'Hip Hop · Tamil Rap', colors: ['#00e0a4', '#00a3ff'] },
-  { name: 'Instructor Name', role: 'Western Faculty', styles: 'Contemporary · Jazz', colors: ['#7b61ff', '#00c2ff'] },
-  { name: 'Instructor Name', role: 'Folk Specialist', styles: 'Folk · Kids batches', colors: ['#ffb800', '#ff5f8f'] },
+  { name: 'Instructor Name', role: 'Founder & Lead Choreographer', styles: 'Bollywood · Custom', colors: ['#9a7bec', '#b9a2f6'], colorsDark: ['#ff4d2e', '#ffb800'] },
+  { name: 'Instructor Name', role: 'Hip Hop Head Coach', styles: 'Hip Hop · Tamil Rap', colors: ['#1a1a1f', '#6a4fd0'], colorsDark: ['#00e0a4', '#00a3ff'] },
+  { name: 'Instructor Name', role: 'Western Faculty', styles: 'Contemporary · Jazz', colors: ['#7b5ce0', '#b7a3f4'], colorsDark: ['#7b61ff', '#00c2ff'] },
+  { name: 'Instructor Name', role: 'Folk Specialist', styles: 'Folk · Kids batches', colors: ['#8b6cf0', '#d6c8fb'], colorsDark: ['#ffb800', '#ff5f8f'] },
 ];
 
 export const values = [

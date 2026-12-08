@@ -1,12 +1,13 @@
 import { useLayoutEffect, useMemo, useRef } from 'react';
 import { useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
-
-const COLORS = ['#ff4d2e', '#ffb800', '#7b61ff', '#00e0a4', '#ff2d55'].map((c) => new THREE.Color(c));
+import { useScenePalette } from '../../../hooks/useTheme.js';
 
 // Light-up dance floor: tiles flash to the beat in the brand palette.
 export default function DiscoFloor({ cols = 11, rows = 7, size = 0.62, bpm = 110 }) {
   const mesh = useRef();
+  const P = useScenePalette();
+  const COLORS = useMemo(() => P.floor.map((c) => new THREE.Color(c)), [P]);
   const count = cols * rows;
   const tmp = useMemo(() => new THREE.Object3D(), []);
   const color = useMemo(() => new THREE.Color(), []);
@@ -25,7 +26,7 @@ export default function DiscoFloor({ cols = 11, rows = 7, size = 0.62, bpm = 110
       }
     }
     mesh.current.instanceMatrix.needsUpdate = true;
-  }, [cols, rows, size, tmp]);
+  }, [cols, rows, size, tmp, COLORS]);
 
   useFrame(({ clock }) => {
     const b = (clock.getElapsedTime() * bpm) / 60;
@@ -54,7 +55,7 @@ export default function DiscoFloor({ cols = 11, rows = 7, size = 0.62, bpm = 110
       {/* dark base under the tiles */}
       <mesh rotation-x={-Math.PI / 2} position-y={-0.005} receiveShadow>
         <planeGeometry args={[cols * size + 0.3, rows * size + 0.3]} />
-        <meshStandardMaterial color="#050505" />
+        <meshStandardMaterial color={P.floorBase} />
       </mesh>
     </group>
   );

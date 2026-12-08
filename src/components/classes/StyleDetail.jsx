@@ -7,6 +7,7 @@ import StyleArt from '../common/StyleArt.jsx';
 import TiltCard from '../common/TiltCard.jsx';
 import Reveal from '../common/Reveal.jsx';
 import MagneticButton from '../common/MagneticButton.jsx';
+import { pickColors, useTheme } from '../../hooks/useTheme.js';
 
 // One full-width block per dance style, alternating sides, with parallax art.
 export default function StyleDetail({ style, index }) {
@@ -15,9 +16,10 @@ export default function StyleDetail({ style, index }) {
   const artY = useTransform(scrollYProgress, [0, 1], [100, -100]);
   const numX = useTransform(scrollYProgress, [0, 1], index % 2 ? [-80, 80] : [80, -80]);
   const flip = index % 2 === 1;
+  const colors = pickColors(style, useTheme());
 
   return (
-    <section id={style.id} className={`style-detail ${flip ? 'style-detail--flip' : ''}`} ref={ref} style={{ '--a': style.colors[0], '--b': style.colors[1] }}>
+    <section id={style.id} className={`style-detail ${flip ? 'style-detail--flip' : ''}`} ref={ref} style={{ '--a': colors[0], '--b': colors[1] }}>
       <motion.span className="style-detail__bignum" style={{ x: numX }} aria-hidden="true">
         0{index + 1}
       </motion.span>
@@ -27,7 +29,7 @@ export default function StyleDetail({ style, index }) {
             <StyleArt style={style} />
             <LazyScene
               className="style-detail__dancer"
-              render={(active) => <SoloScene style={style.id} accent={style.colors[0]} active={active} />}
+              render={(active) => <SoloScene style={style.id} accent={colors[0]} active={active} />}
             />
           </TiltCard>
         </motion.div>

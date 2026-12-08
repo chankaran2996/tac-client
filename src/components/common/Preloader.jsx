@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from 'react';
 import { motion } from 'framer-motion';
+import { logoFor, useTheme } from '../../hooks/useTheme.js';
 
 export default function Preloader({ onDone }) {
+  const theme = useTheme();
   const [count, setCount] = useState(0);
   const doneRef = useRef(onDone);
   doneRef.current = onDone;
@@ -30,7 +32,7 @@ export default function Preloader({ onDone }) {
       transition={{ duration: 0.9, ease: [0.76, 0, 0.24, 1] }}
     >
       <motion.img
-        src="/logo-white.png"
+        src={logoFor(theme)}
         alt="TAC Studios"
         initial={{ opacity: 0, scale: 0.85, filter: 'blur(10px)' }}
         animate={{ opacity: 1, scale: 1, filter: 'blur(0px)' }}

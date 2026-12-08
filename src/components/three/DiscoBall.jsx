@@ -3,6 +3,7 @@ import { Canvas, useFrame } from '@react-three/fiber';
 import { Float, Sparkles } from '@react-three/drei';
 import * as THREE from 'three';
 import { useWindowPointer } from '../../hooks/useWindowPointer.js';
+import { useScenePalette } from '../../hooks/useTheme.js';
 
 function Ball({ pointer }) {
   const ball = useRef();
@@ -30,21 +31,23 @@ function Ball({ pointer }) {
 // Coloured stage lights orbiting the ball so its facets flicker.
 function StageLights() {
   const group = useRef();
+  const P = useScenePalette();
   useFrame(({ clock }) => {
     group.current.rotation.y = clock.getElapsedTime() * 0.8;
   });
   return (
     <group ref={group}>
-      <pointLight position={[4, 1, 2]} intensity={60} color="#ff4d2e" />
-      <pointLight position={[-4, -1, 2]} intensity={60} color="#7b61ff" />
-      <pointLight position={[0, 3, -3]} intensity={50} color="#ffb800" />
-      <pointLight position={[0, -3, 3]} intensity={40} color="#00e0a4" />
+      <pointLight position={[4, 1, 2]} intensity={60} color={P.ballLights[0]} />
+      <pointLight position={[-4, -1, 2]} intensity={60} color={P.ballLights[1]} />
+      <pointLight position={[0, 3, -3]} intensity={50} color={P.ballLights[2]} />
+      <pointLight position={[0, -3, 3]} intensity={40} color={P.ballLights[3]} />
     </group>
   );
 }
 
 export default function DiscoBall() {
   const pointer = useWindowPointer();
+  const P = useScenePalette();
   return (
     <Canvas camera={{ position: [0, 0, 6], fov: 45 }} dpr={[1, 1.75]} gl={{ alpha: true }}>
       <ambientLight intensity={0.25} />
@@ -53,7 +56,7 @@ export default function DiscoBall() {
       <Float speed={1.2} floatIntensity={0.6} rotationIntensity={0.2}>
         <Ball pointer={pointer} />
       </Float>
-      <Sparkles count={70} scale={[7, 6, 4]} size={3} speed={0.6} color="#ffd27a" />
+      <Sparkles count={70} scale={[7, 6, 4]} size={3} speed={0.6} color={P.sparkles} />
     </Canvas>
   );
 }

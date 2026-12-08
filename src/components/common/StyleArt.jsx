@@ -1,8 +1,9 @@
 import { motion } from 'framer-motion';
+import { pickColors, useTheme } from '../../hooks/useTheme.js';
 
 // Generated artwork for a dance style (used where a photo would go).
 export default function StyleArt({ style, label = true, className = '' }) {
-  const [a, b] = style.colors;
+  const [a, b] = pickColors(style, useTheme());
   return (
     <div className={`style-art ${className}`} style={{ '--a': a, '--b': b }}>
       <motion.div

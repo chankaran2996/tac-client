@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useMotionValueEvent, useScroll } from 'framer-motion';
 import { navLinks } from '../../data/content.js';
 import MagneticButton from './MagneticButton.jsx';
+import { logoFor, toggleTheme, useTheme } from '../../hooks/useTheme.js';
 
 export default function Navbar() {
   const { scrollY } = useScroll();
@@ -10,6 +11,8 @@ export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const location = useLocation();
+  const theme = useTheme();
+  const isDark = theme === 'dark';
 
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0;
@@ -30,7 +33,7 @@ export default function Navbar() {
         transition={{ duration: 0.35, ease: [0.22, 1, 0.36, 1] }}
       >
         <Link to="/" className="navbar__logo" aria-label="TAC Studios home">
-          <img src="/logo-white.png" alt="TAC Studios" />
+          <img src={logoFor(theme)} alt="TAC Studios" />
         </Link>
 
         <nav className="navbar__links" aria-label="Main">
@@ -43,6 +46,24 @@ export default function Navbar() {
         </nav>
 
         <div className="navbar__actions">
+          <button
+            type="button"
+            className="theme-toggle"
+            onClick={toggleTheme}
+            aria-label={isDark ? 'Switch to light theme' : 'Switch to dark theme'}
+            title={isDark ? 'Light theme' : 'Dark theme'}
+          >
+            {isDark ? (
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+                <circle cx="12" cy="12" r="4.5" />
+                <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" />
+              </svg>
+            ) : (
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M20.5 14.5A8.5 8.5 0 1 1 9.5 3.5a7 7 0 0 0 11 11z" />
+              </svg>
+            )}
+          </button>
           <MagneticButton to="/contact" className="btn btn--accent btn--sm navbar__cta">
             Free Trial
           </MagneticButton>
